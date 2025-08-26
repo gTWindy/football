@@ -6,23 +6,17 @@
   <meta http-equiv="Content-Type" content="text/html;">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="32x32">
-  <title>Войти</title>
-  <link rel="stylesheet" href="main.css">
+  <title>Регистрация</title>
+  <link rel="stylesheet" href="static/css/main.css">
 </head>
 
 <body>
   <div class="welcome">
-    <form action="indx.html">
+    <form action="/registration" method="POST">
       <label for="username">Имя пользователя:</label>
-      <input type="text" id="username" name="username" placeholder="Введите ваше имя">
-  
-      <br><br>
-  
+      <input type="text" id="username" name="username" placeholder="Укажите ваше имя">
       <label for="password">Пароль:</label>
-      <input type="password" id="password" name="password" placeholder="Введите пароль">
-  
-      <br><br>
-  
+      <input type="password" id="password" name="password" placeholder="Придумайте пароль">
       <input class="Отправить" type="submit" value="Отправить">
     </form>
   </div>
